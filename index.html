@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CHAOS NJING 😹</title>
+  <style>
+    body {
+      background: black;
+      color: lime;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 50px;
+    }
+    button {
+      margin: 10px;
+      padding: 15px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background: red;
+      color: white;
+    }
+    #box {
+      margin-top: 30px;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>WEB CHAOS GAK JELAS 😹</h1>
+  <p>Klik tombol kalo berani, njing</p>
+
+  <button onclick="chaos()">CHAOS</button>
+  <button onclick="insult()">MAKI GUE</button>
+  <button onclick="shake()">GOYANG</button>
+
+  <div id="box"></div>
+
+  <script>
+    const chaosText = [
+      "HIDUP LU ANEH 😹",
+      "OTAK LU BUFFERING 🤭",
+      "INI WEB GAK GUNA",
+      "KENAPA LU MASIH DI SINI?",
+      "SELAMAT, LU KECOHONG"
+    ];
+
+    const insultText = [
+      "LU BACOT TAPI NANYA 😹",
+      "OTAK ADA, DIPAKE JARANG",
+      "LU ISENG, WEB LEBIH ISENG",
+      "INI WEB LEBIH WARAS DARI LU"
+    ];
+
+    function chaos() {
+      document.body.style.background =
+        `rgb(${rand()},${rand()},${rand()})`;
+      document.getElementById("box").innerText =
+        chaosText[Math.floor(Math.random() * chaosText.length)];
+    }
+
+    function insult() {
+      document.getElementById("box").innerText =
+        insultText[Math.floor(Math.random() * insultText.length)];
+    }
+
+    function shake() {
+      document.body.style.transform = "rotate(1deg)";
+      setTimeout(() => {
+        document.body.style.transform = "rotate(-1deg)";
+      }, 100);
+      setTimeout(() => {
+        document.body.style.transform = "rotate(0deg)";
+      }, 200);
+    }
+
+    function rand() {
+      return Math.floor(Math.random() * 255);
+    }
+  </script>
+
+</body>
+</html>
